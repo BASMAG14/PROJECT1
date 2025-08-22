@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Parfumora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+         <span class="shop-text">perfumora</span>
+     </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="info.html">About</a>
+            <a href="Pro.html">Product</a>
+            <a href="contact.html">Contact</a>
+            <!-- Ajoutez le panier ici -->
+        <div class="cart-icon-container">
+            <div class="cart-icon">
+                🛒 <span class="cart-count">0</span>
+            </div>
+            <div class="cart-dropdown">
+                <div class="cart-items">
+                    
+                </div>
+                <div class="cart-total">
+                    Total: $<span class="total-amount">0</span>
+                </div>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </div>
+        </nav>
+       
+        <div class="divider"></div>
+    
+</header>
+
+<main style="padding: 20px; max-width: 800px; margin: auto;">
+    <h1>Contactez-nous</h1>
+    <p>Nous sommes là pour vous aider ! N'hésitez pas à nous contacter pour toute question concernant nos parfums.</p>
+
+    <div style="margin: 30px 0;">
+        <h2>Informations de contact</h2>
+        <ul style="list-style: none; padding: 0;">
+            <li style="margin: 10px 0;">📧 Email: contact@parfumora.com</li>
+            <li style="margin: 10px 0;">📞 Téléphone: +33 1 23 45 67 89</li>
+            <li style="margin: 10px 0;">📍 Adresse: 123 Rue des Parfums, 75001 SAFI</li>
+        </ul>
+    </div>
+
+    <div style="margin: 30px 0;">
+        <h2>Formulaire de contact</h2>
+        <form style="display: flex; flex-direction: column; gap: 15px;">
+            <div>
+                <label for="nom" style="display: block; margin-bottom: 5px; font-weight: bold;">Nom complet:</label>
+                <input type="text" id="nom" name="nom" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+            <div>
+                <label for="email" style="display: block; margin-bottom: 5px; font-weight: bold;">Email:</label>
+                <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+            <div>
+                <label for="sujet" style="display: block; margin-bottom: 5px; font-weight: bold;">Sujet:</label>
+                <input type="text" id="sujet" name="sujet" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+            <div>
+                <label for="message" style="display: block; margin-bottom: 5px; font-weight: bold;">Message:</label>
+                <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; resize: vertical;"></textarea>
+            </div>
+            <button type="submit" style="background: #bd60d0b6; color: white; padding: 12px 25px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; align-self: flex-start;">Envoyer le message</button>
+        </form>
+    </div>
+
+    <a href="index.html" style="display:inline-block; margin-top:20px; text-decoration:none; color:white; background:black; padding:10px 15px;">Retour à l'accueil</a>
+</main>
+
+</body>
+</html>

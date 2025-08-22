@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Services - Parfumora</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .services-hero {
+            background: linear-gradient(135deg, #f8f9fa 0%, #f0e6ed 100%);
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .services-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23d4af37" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23d4af37" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="%23d4af37" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            pointer-events: none;
+        }
+
+        .services-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+            position: relative;
+            z-index: 2;
+        }
+
+        .services-hero p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            line-height: 1.6;
+            position: relative;
+            z-index: 2;
+        }
+
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 1px solid #f0f0f0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #d4af37, #e5c158);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #d4af37, #e5c158);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            color: white;
+        }
+
+        .service-card h3 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .service-features {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .service-features li {
+            padding: 8px 0;
+            color: #555;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .expertise-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e3d6de 100%);
+            padding: 80px 20px;
+            margin: 60px 0;
+        }
+
+        .expertise-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .expertise-content h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 40px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .expertise-item {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .expertise-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .expertise-item h4 {
+            color: #d4af37;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .expertise-item p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #333 0%, #555 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-content h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .cta-content p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #d4af37, #e5c158);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+        }
+
+        @media (max-width: 768px) {
+            .services-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .service-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .service-card {
+                padding: 30px;
+            }
+            
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+         <span class="shop-text">perfumora</span>
+     </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="info.html">About</a>
+            <a href="Pro.html">Product</a>
+            <a href="contact.html">Contact</a>
+            
+        <div class="cart-icon-container">
+            <div class="cart-icon">
+                🛒 <span class="cart-count">0</span>
+            </div>
+            <div class="cart-dropdown">
+                <div class="cart-items">
+                    
+                </div>
+                <div class="cart-total">
+                    Total: $<span class="total-amount">0</span>
+                </div>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </div>
+        </nav>
+       
+        <div class="divider"></div>
+    
+</header>
+
+<section class="services-hero">
+    <h1>Nos Services</h1>
+    <p>Découvrez notre expertise dans l'art du parfum. Nous vous accompagnons dans votre quête de la fragrance parfaite avec des services personnalisés et une expertise reconnue.</p>
+</section>
+
+<div class="services-container">
+    <div class="service-grid">
+        <div class="service-card">
+            <div class="service-icon">👃</div>
+            <h3>Consultation Olfactive</h3>
+            <p>Notre équipe d'experts parfumeurs vous guide dans la découverte de votre signature olfactive unique. Une expérience personnalisée pour trouver la fragrance qui vous ressemble.</p>
+            <ul class="service-features">
+                <li>Analyse de votre personnalité</li>
+                <li>Test de fragrances personnalisé</li>
+                <li>Recommandations sur mesure</li>
+                <li>Suivi post-achat</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🎁</div>
+            <h3>Packaging Personnalisé</h3>
+            <p>Transformez votre parfum en un cadeau inoubliable avec notre service de packaging personnalisé. Emballages luxueux et personnalisés pour chaque occasion.</p>
+            <ul class="service-features">
+                <li>Emballages de luxe</li>
+                <li>Personnalisation du message</li>
+                <li>Ribbons et accessoires</li>
+                <li>Livraison soignée</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🏢</div>
+            <h3>Services Entreprise</h3>
+            <p>Créez une identité olfactive pour votre entreprise. Nos parfums d'ambiance et collections corporate reflètent les valeurs de votre marque.</p>
+            <ul class="service-features">
+                <li>Parfums d'ambiance</li>
+                <li>Collections corporate</li>
+                <li>Événements spéciaux</li>
+                <li>Formation olfactive</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💝</div>
+            <h3>Création Sur Mesure</h3>
+            <p>Réalisez votre rêve avec un parfum créé exclusivement pour vous. Notre atelier de création vous accompagne dans la conception de votre fragrance unique.</p>
+            <ul class="service-features">
+                <li>Consultation créative</li>
+                <li>Formulation personnalisée</li>
+                <li>Tests et ajustements</li>
+                <li>Bouteille personnalisée</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📚</div>
+            <h3>Ateliers Olfactifs</h3>
+            <p>Plongez dans l'univers fascinant du parfum avec nos ateliers éducatifs. Apprenez l'histoire, la composition et l'art de la parfumerie.</p>
+            <ul class="service-features">
+                <li>Histoire du parfum</li>
+                <li>Composition olfactive</li>
+                <li>Dégustation guidée</li>
+                <li>Certificat de participation</li>
+            </ul>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🚚</div>
+            <h3>Livraison Premium</h3>
+            <p>Profitez d'une expérience d'achat exceptionnelle avec notre service de livraison premium. Emballage soigné et suivi personnalisé.</p>
+            <ul class="service-features">
+                <li>Livraison express</li>
+                <li>Emballage sécurisé</li>
+                <li>Suivi en temps réel</li>
+                <li>Service client dédié</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<section class="expertise-section">
+    <div class="expertise-content">
+        <h2>Notre Expertise</h2>
+        <div class="expertise-grid">
+            <div class="expertise-item">
+                <h4>15+ Années d'Expérience</h4>
+                <p>Plus de 15 ans d'expertise dans l'art de la parfumerie et la satisfaction client.</p>
+            </div>
+            <div class="expertise-item">
+                <h4>1000+ Clients Satisfaits</h4>
+                <p>Une communauté fidèle de clients qui nous font confiance pour leurs fragrances.</p>
+            </div>
+            <div class="expertise-item">
+                <h4>50+ Fragrances Uniques</h4>
+                <p>Une collection exclusive de plus de 50 fragrances créées avec passion et savoir-faire.</p>
+            </div>
+            <div class="expertise-item">
+                <h4>Certification Qualité</h4>
+                <p>Nos produits respectent les plus hauts standards de qualité et de sécurité.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="cta-content">
+        <h2>Prêt à Découvrir Votre Fragrance ?</h2>
+        <p>Contactez-nous dès aujourd'hui pour une consultation personnalisée et découvrez le parfum qui vous ressemble.</p>
+        <a href="contact.html" class="cta-button">Prendre Rendez-vous</a>
+    </div>
+</section>
+
+</body>
+</html>
