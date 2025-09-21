@@ -1,34 +1,33 @@
-# 🌸 Perfumora – 3D Interactive Perfume Store
+# 🌸 Perfumora – Boutique de Parfums Interactive 3D
 
-Perfumora is a **3D interactive perfume store website** that delivers a modern e-commerce experience.  
-It features a **dynamic product carousel, shopping cart, and checkout simulation**, designed with **smooth animations and responsive UI**.
-
----
-
-## ✨ Features
-
-- 🛍️ **3D Interactive Product Showcase** – Explore perfumes in a visually immersive carousel.  
-- 💳 **Shopping Cart & Checkout Simulation** – Add products and simulate a full purchase flow.  
-- 🎨 **Modern UI/UX** – Smooth animations and a fully responsive design for all devices.  
-- 🔗 **Social Media Integration** – Easy sharing and engagement options.  
-- ⚡ **Fast & Lightweight** – Optimized for performance.  
+Perfumora est un **site web de boutique de parfums interactive en 3D** qui offre une expérience e-commerce moderne.  
+Il comprend **un carrousel de produits dynamique, un panier d'achat et une simulation de paiement**, conçus avec **des animations fluides et une interface responsive**.
 
 ---
 
-##  Demo Video
+## ✨ Fonctionnalités
+
+- 🛍️ **Présentation de Produits Interactive 3D** – Découvrez les parfums dans un carrousel visuellement immersif.  
+- 💳 **Panier d'Achat & Simulation de Paiement** – Ajoutez des produits et simulez un processus d'achat complet.  
+- 🎨 **Interface Moderne (UI/UX)** – Animations fluides et design entièrement responsive pour tous les appareils.  
+- 🔗 **Intégration des Réseaux Sociaux** – Options de partage et d'engagement facile.  
+- ⚡ **Rapide et Léger** – Optimisé pour des performances optimales.  
+
+---
+
+
+## 📹 Vidéo de Démonstration
 
 [![Watch the demo](https://img.youtube.com/vi/GevYLNlSjMA/maxresdefault.jpg)](https://youtu.be/GevYLNlSjMA)
 
 
 
 
-## 🛠️ Tech Stack
+## 🛠️ Technologies Utilisées
 
 - **Frontend:** HTML, CSS, JavaScript  
-- **Animations:** CSS Transitions & JavaScript Effects  
-- **3D Effects:** (mention if you used Three.js, GSAP, etc.)  
-- **Responsive Design:** Media queries & modern CSS  
-
----
+- **Animations:** Transitions CSS et Effets JavaScript  
+- **Effets 3D:** (précisez si vous avez utilisé Three.js, GSAP, etc.)  
+- **Design Responsive:** Media queries et CSS moderne  
 
 
